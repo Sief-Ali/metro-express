@@ -1,0 +1,14 @@
+README.md
+  h_9d53dd331af312 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "177310e3be04c52d6f3f34a4a7a975d886d5914c",
+  "prompts": {},
+  "humans": {
+    "h_9d53dd331af312": {
+      "author": "Sief Ali <sief4136@gmail.com>"
+    }
+  }
+}
